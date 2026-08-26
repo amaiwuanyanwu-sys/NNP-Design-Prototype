@@ -14,8 +14,9 @@
     --white: #ffffff;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: 'Inter', sans-serif; height: 100vh; overflow: hidden; display: flex; background: var(--n100); }
-  button { font-family: 'Inter', sans-serif; cursor: pointer; }
+  body { font-family: 'Inter', sans-serif; height: 100vh; overflow: hidden; display: flex; background: var(--n100); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  button, input, textarea, select { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  button { cursor: pointer; }
   .hidden { display: none !important; }
 
   /* ===== Main navigation (dark) ===== */
@@ -842,7 +843,7 @@
   .rd-img { height: 172px; border-bottom: 1px solid var(--n300); }
   .rd-body { padding: 16px; display: flex; flex-direction: column; gap: 12px; }
   .rd-title { font-size: 16px; font-weight: 600; color: var(--n800); line-height: 1.5; }
-  .rd-tags { display: flex; flex-wrap: wrap; gap: 4px; }
+  .rd-tags { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
   .rd-actions { display: flex; }
   .rd-actions .btn { flex: 1; gap: 6px; }
   .rd-actions .btn svg { width: 20px; height: 20px; flex-shrink: 0; }
